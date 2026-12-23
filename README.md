@@ -30,9 +30,9 @@ All six reels were made with this workflow. **Click one to watch it with sound.*
 
 <table>
   <tr>
-    <td width="33%"><a href="demos/coffee.mp4"><img src="images/coffee.webp" alt="Coffee reel" width="100%"></a></td>
-    <td width="33%"><a href="demos/briefing.mp4"><img src="images/briefing.webp" alt="Briefing reel" width="100%"></a></td>
-    <td width="33%"><a href="demos/one-thing.mp4"><img src="images/one-thing.webp" alt="Focus reel" width="100%"></a></td>
+    <td width="33%"><a href="https://github.com/user-attachments/assets/6cd3b61b-44be-4f69-985d-bbe19dfe67b3"><img src="images/coffee.webp" alt="Coffee reel" width="100%"></a></td>
+    <td width="33%"><a href="https://github.com/user-attachments/assets/add720ea-e8fd-4302-bd41-5cdab8002f25"><img src="images/briefing.webp" alt="Briefing reel" width="100%"></a></td>
+    <td width="33%"><a href="https://github.com/user-attachments/assets/96d420a0-e95a-4da2-8480-48b72b6f7707"><img src="images/one-thing.webp" alt="Focus reel" width="100%"></a></td>
   </tr>
   <tr>
     <td align="center"><b>Fresh coffee</b></td>
@@ -40,9 +40,9 @@ All six reels were made with this workflow. **Click one to watch it with sound.*
     <td align="center"><b>One thing at a time</b></td>
   </tr>
   <tr>
-    <td><a href="demos/usage.mp4"><img src="images/usage.webp" alt="Usage reel" width="100%"></a></td>
-    <td><a href="demos/first-draft.mp4"><img src="images/first-draft.webp" alt="First draft reel" width="100%"></a></td>
-    <td><a href="demos/habit.mp4"><img src="images/habit.webp" alt="Prompting habit reel" width="100%"></a></td>
+    <td><a href="https://github.com/user-attachments/assets/6c700c1e-8226-404b-94c4-94dd081bd76c"><img src="images/usage.webp" alt="Usage reel" width="100%"></a></td>
+    <td><a href="https://github.com/user-attachments/assets/90a706f5-dcce-40f2-ba66-6d400c00ba0b"><img src="images/first-draft.webp" alt="First draft reel" width="100%"></a></td>
+    <td><a href="https://github.com/user-attachments/assets/929ffe28-75ee-4cba-8cac-b9b8e09bd1b0"><img src="images/habit.webp" alt="Prompting habit reel" width="100%"></a></td>
   </tr>
   <tr>
     <td align="center"><b>Where your usage goes</b></td>
