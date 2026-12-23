@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/javidshaikhf/claude-cinematic-reels/raw/main/reel-maker.zip"><img src="images/button-download.png" alt="Download the skill" height="52"></a>
+  <a href="https://github.com/ClaudeWorkflows/claude-cinematic-reels/raw/main/reel-maker.zip"><img src="images/button-download.png" alt="Download the skill" height="52"></a>
   &nbsp;
   <a href="https://www.youtube.com/@claudeworkflows"><img src="images/button-youtube.png" alt="Watch on YouTube" height="52"></a>
 </p>
@@ -66,7 +66,7 @@ Claude stops twice and waits for your yes: once for the plan, and once for the s
 It works in the normal [Claude app](https://claude.ai), in your browser or on your computer. You need a paid Claude plan.
 
 **1. Add the skill**<br>
-[Download reel-maker.zip](https://github.com/javidshaikhf/claude-cinematic-reels/raw/main/reel-maker.zip) and keep it zipped. In Claude, open **Plugins**, click **Add**, choose **Upload plugin**, and pick the file.
+[Download reel-maker.zip](https://github.com/ClaudeWorkflows/claude-cinematic-reels/raw/main/reel-maker.zip) and keep it zipped. In Claude, open **Plugins**, click **Add**, choose **Upload plugin**, and pick the file.
 
 **2. Connect the photos**<br>
 Open [Unsplash for Claude](https://claude.com/marketplace/plugins/unsplash) and click **Add to Claude**. It's free.
