@@ -5,7 +5,7 @@
 <p align="center">
   <a href="https://github.com/ClaudeWorkflows/claude-cinematic-reels/raw/main/reel-maker.zip"><img src="images/button-download.png" alt="Download the skill" height="52"></a>
   &nbsp;
-  <a href="https://www.youtube.com/@claudeworkflows"><img src="images/button-youtube.png" alt="Watch on YouTube" height="52"></a>
+  <a href="https://youtu.be/3ELRISn7FUk"><img src="images/button-youtube.png" alt="Watch on YouTube" height="52"></a>
 </p>
 
 <h1 align="center">Cinematic reels, made by Claude</h1>
@@ -21,7 +21,8 @@ adds the music and the sounds, and gives you a finished vertical video.
   <a href="#set-it-up-once">Setup</a> ·
   <a href="#make-your-first-reel">First reel</a> ·
   <a href="reel-maker/PROMPTS.md">All prompts</a> ·
-  <a href="https://www.youtube.com/@claudeworkflows">YouTube</a>
+  <a href="https://youtu.be/3ELRISn7FUk">Watch the video</a> ·
+  <a href="https://www.youtube.com/@claudeworkflows">YouTube channel</a>
 </p>
 
 ## See what it makes
@@ -58,7 +59,7 @@ All six reels were made with this workflow. **Press play and turn the sound on.*
 Claude stops twice and waits for your yes: once for the plan, and once for the still pictures. Everything else happens on its own.
 
 <p align="center">
-  <a href="https://www.youtube.com/@claudeworkflows"><img src="images/youtube.png" alt="Watch how it works on the Claude Workflows YouTube channel" width="100%"></a>
+  <a href="https://youtu.be/3ELRISn7FUk"><img src="images/youtube.png" alt="Watch how it works on the Claude Workflows YouTube channel" width="100%"></a>
 </p>
 
 ## Set it up once
